@@ -1,0 +1,13 @@
+{
+  "name": "nomadlife-omni-core",
+  "version": "1.0.0",
+  "description": "Pan-Asia Big 5 Omni Core Dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
